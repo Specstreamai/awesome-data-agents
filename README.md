@@ -143,6 +143,7 @@ At L1 level, data agents start to have the capabilities to provide preliminary a
 - [Data Imputation with Limited Data Redundancy Using Data Lakes](https://www.vldb.org/pvldb/vol18/p3354-tang.pdf) - *VLDB 2025*
 - [Unidm: A unified framework for data manipulation with large language models](https://arxiv.org/pdf/2405.06510) - *MLSys 2024*
 - [LLMClean: Context-Aware Tabular Data Cleaning via LLM-Generated OFDs](https://arxiv.org/abs/2404.18681) - *ADBIS 2024*
+- [SpecStream](https://specstream.ai) : Live web search API, URL extraction, and 13.8M+ structured CSV datasets with source URLs for AI agents and data pipelines.
 ##### Data Integration
 - [Table-GPT: Table-tuned GPT for Diverse Table Tasks](https://arxiv.org/pdf/2310.09263) - *SIGMOD 2024*
 - [Cost-Effective In-Context Learning for Entity Resolution: A Design Space Exploration](https://arxiv.org/pdf/2312.03987) - *ICDE 2024*
